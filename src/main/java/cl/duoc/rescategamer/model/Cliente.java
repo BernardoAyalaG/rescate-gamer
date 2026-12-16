@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Cliente de Rescate Gamer. Un cliente puede tener varios pedidos. */
 public class Cliente {
 
     private final String rut;

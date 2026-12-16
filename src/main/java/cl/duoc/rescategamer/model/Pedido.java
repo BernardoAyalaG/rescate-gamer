@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Elemento principal del negocio: el pedido de un producto hecho por un cliente. */
 public abstract class Pedido {
 
     public static final int PRECIO_MINIMO = 1_000;
@@ -30,23 +29,18 @@ public abstract class Pedido {
         this.estado = EstadoPedido.SOLICITADO;
     }
 
-    /** Cada tipo calcula el precio final con su propia regla (polimorfismo). */
     public abstract int calcularPrecioFinal();
 
-    /** Nombre del tipo de pedido, para mostrar en la tabla. */
     public abstract String getTipo();
 
-    /** Ajusta el precio base en un porcentaje (positivo suma, negativo resta). */
     protected int aplicarPorcentaje(int porcentaje) {
         return aplicarPorcentaje(precioBase, porcentaje);
     }
 
-    /** Ajusta un monto cualquiera en un porcentaje, redondeado a pesos enteros. */
     protected int aplicarPorcentaje(int monto, int porcentaje) {
         return (int) Math.round(monto * (100 + porcentaje) / 100.0);
     }
 
-    /** Pasa el pedido al estado siguiente en el orden definido. */
     public void avanzarEstado() {
         this.estado = estado.siguiente();
     }
@@ -92,7 +86,6 @@ public abstract class Pedido {
         return estado;
     }
 
-    /** Se usa para reconstruir un pedido guardado en la base de datos. */
     public void setEstado(EstadoPedido estado) {
         if (estado == null) {
             throw new IllegalArgumentException("El estado es obligatorio.");

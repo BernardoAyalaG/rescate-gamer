@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Tipo de dispositivo de un hardware/periférico (lista cerrada). */
 public enum TipoDispositivo {
     CONTROL("Control"),
     TECLADO("Teclado"),

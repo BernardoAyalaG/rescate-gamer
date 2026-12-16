@@ -11,7 +11,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-/** Implementación de ClienteDAO sobre Oracle usando sentencias parametrizadas. */
 public class ClienteDAOImpl implements ClienteDAO {
 
     private static final int ORA_REGISTRO_DUPLICADO = 1;

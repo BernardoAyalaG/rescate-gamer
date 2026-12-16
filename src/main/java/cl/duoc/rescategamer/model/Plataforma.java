@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Plataformas disponibles para un pedido (lista cerrada). */
 public enum Plataforma {
     PC("PC"),
     PLAYSTATION("PlayStation"),

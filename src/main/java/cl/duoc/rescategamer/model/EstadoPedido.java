@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Estados del pedido, en el orden en que avanzan. Todo pedido se registra en SOLICITADO. */
 public enum EstadoPedido {
     SOLICITADO("Solicitado"),
     EN_PREPARACION("En preparación"),
@@ -21,7 +20,6 @@ public enum EstadoPedido {
         return this == values()[values().length - 1];
     }
 
-    /** Devuelve el estado que sigue en el orden definido. */
     public EstadoPedido siguiente() {
         if (esUltimo()) {
             throw new IllegalStateException("El pedido ya está en el último estado (Entregado).");

@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Pedido de una edición especial (digital deluxe, coleccionista o limitada). */
 public class EdicionEspecial extends Pedido {
 
     public static final String PREFIJO = "ED";

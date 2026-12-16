@@ -20,15 +20,12 @@ import java.sql.Types;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Implementación de PedidoDAO sobre Oracle usando sentencias parametrizadas. */
 public class PedidoDAOImpl implements PedidoDAO {
 
-    // Valores de la tabla tipo_pedido
     private static final int TIPO_JUEGO_FISICO = 1;
     private static final int TIPO_HARDWARE = 2;
     private static final int TIPO_EDICION_ESPECIAL = 3;
 
-    // Códigos de error de Oracle que se traducen a mensajes para el usuario
     private static final int ORA_REGISTRO_DUPLICADO = 1;
     private static final int ORA_CLAVE_PADRE_NO_ENCONTRADA = 2291;
 

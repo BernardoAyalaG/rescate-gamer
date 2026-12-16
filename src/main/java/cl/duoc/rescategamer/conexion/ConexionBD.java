@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class ConexionBD {
 
-    private static final String URL ="jdbc:oracle:thin:@examendb_high?TNS_ADMIN=F:/DUOC/Wallet_examenDB";
+    private static final String URL = "jdbc:oracle:thin:@examendb_high?TNS_ADMIN=F:/DUOC/Wallet_examenDB";
     private static final String USUARIO = "admin";
     private static final String CLAVE = "Apex.Duoc.2026";
 

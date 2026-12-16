@@ -1,6 +1,5 @@
 package cl.duoc.rescategamer.model;
 
-/** Condición de un juego físico/retro (lista cerrada). */
 public enum Condicion {
     NUEVO("Nuevo"),
     USADO("Usado"),

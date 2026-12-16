@@ -9,10 +9,6 @@ import cl.duoc.rescategamer.model.Pedido;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * Centraliza las operaciones de datos de la aplicación. El controlador solo habla con esta clase,
- * y esta clase solo conoce las interfaces DAO (nunca la implementación concreta).
- */
 public class RescateGamerRepository {
 
     private final PedidoDAO pedidoDAO;
@@ -39,7 +35,7 @@ public class RescateGamerRepository {
         clienteDAO.insertar(cliente);
     }
 
-    /** Registra el pedido; si su cliente aún no existe, lo registra en ese momento (RF1). */
+    /** Registra el pedido; si el cliente aún no existe, lo registra en ese momento (RF1). */
     public void registrarPedido(Pedido pedido) throws PersistenciaException {
         asegurarCliente(pedido.getCliente());
         pedidoDAO.insertar(pedido);

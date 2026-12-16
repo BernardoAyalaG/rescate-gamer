@@ -2,7 +2,6 @@ package cl.duoc.rescategamer.model;
 
 import java.util.List;
 
-/** Pedido de un hardware o periférico. */
 public class Hardware extends Pedido implements Garantizable {
 
     public static final String PREFIJO = "HW";

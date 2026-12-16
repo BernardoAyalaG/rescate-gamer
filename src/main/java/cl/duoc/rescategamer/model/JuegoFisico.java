@@ -2,7 +2,6 @@ package cl.duoc.rescategamer.model;
 
 import java.time.Year;
 
-/** Pedido de un juego físico o retro. */
 public class JuegoFisico extends Pedido implements Garantizable {
 
     public static final String PREFIJO = "JF";
