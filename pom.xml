@@ -26,8 +26,17 @@
             <artifactId>javafx-fxml</artifactId>
             <version>${javafx.version}</version>
         </dependency>
-        <!-- El conector de Oracle (ojdbc11) se agrega en el commit de la conexion,
-             con la misma version que funciono en la EP3. -->
+        <dependency>
+            <groupId>com.oracle.database.jdbc</groupId>
+            <artifactId>ojdbc11</artifactId>
+            <version>23.26.4.0.0</version>
+        </dependency>
+        <!-- Proveedor de seguridad Oracle PKI para leer cwallet.sso -->
+        <dependency>
+            <groupId>com.oracle.database.security</groupId>
+            <artifactId>oraclepki</artifactId>
+            <version>23.26.4.0.0</version>
+        </dependency>
     </dependencies>
 
     <build>
