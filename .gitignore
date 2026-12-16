@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# Compilados y registros
+*.class
+*.log
+
+# Editores
+.idea/
+.vscode/
+nbproject/
+*.iml
+
+# Credenciales / wallet de Oracle
+Wallet_*/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
