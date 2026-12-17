@@ -1,14 +1,14 @@
 .root {
-    -fondo: #12141c;
-    -panel: #1b1f2b;
-    -panel-alto: #232a3d;
-    -borde: #2f364a;
-    -texto: #e8eaf2;
-    -texto-suave: #9aa3b8;
-    -acento: #7c5cff;
-    -acento-suave: #3b2f85;
-    -peligro: #ff5d6c;
-    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fondo: #110d17;
+    -panel: #1b1424;
+    -panel-alto: #281e36;
+    -borde: #47365e;
+    -texto: #f5f0e1;
+    -texto-suave: #b3a4c7;
+    -acento: #ffb000;
+    -acento-suave: #5c3a00;
+    -peligro: #ff3b5c;
+    -fx-font-family: "Consolas", "Courier New", "Segoe UI", sans-serif;
     -fx-font-size: 13px;
 }
 
@@ -48,9 +48,9 @@
 
 .panel {
     -fx-background-color: -panel;
-    -fx-background-radius: 10;
+    -fx-background-radius: 6;
     -fx-border-color: -borde;
-    -fx-border-radius: 10;
+    -fx-border-radius: 6;
 }
 
 .barra-botones .resumen {
@@ -66,10 +66,10 @@
 .text-field, .combo-box-base {
     -fx-background-color: -panel-alto;
     -fx-text-fill: -texto;
-    -fx-prompt-text-fill: #6c7590;
+    -fx-prompt-text-fill: #847399;
     -fx-border-color: -borde;
-    -fx-border-radius: 6;
-    -fx-background-radius: 6;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
 }
 
 .text-field {
@@ -115,8 +115,8 @@
     -fx-background-color: -panel-alto;
     -fx-text-fill: -texto;
     -fx-border-color: -borde;
-    -fx-border-radius: 6;
-    -fx-background-radius: 6;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
     -fx-padding: 8 16 8 16;
     -fx-cursor: hand;
 }
@@ -132,7 +132,7 @@
 .boton-primario {
     -fx-background-color: -acento;
     -fx-border-color: -acento;
-    -fx-text-fill: white;
+    -fx-text-fill: #110d17;
     -fx-font-weight: bold;
 }
 
@@ -145,11 +145,11 @@
 .table-view {
     -fx-background-color: -panel;
     -fx-control-inner-background: -panel;
-    -fx-control-inner-background-alt: #202536;
+    -fx-control-inner-background-alt: #21192e;
     -fx-table-cell-border-color: transparent;
     -fx-border-color: -borde;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
 }
 
 .table-view .column-header-background {
@@ -163,7 +163,7 @@
 }
 
 .table-view .column-header .label {
-    -fx-text-fill: -texto;
+    -fx-text-fill: -acento;
     -fx-font-weight: bold;
     -fx-alignment: CENTER-LEFT;
     -fx-padding: 0 0 0 10;
@@ -201,7 +201,7 @@
 }
 
 .dialog-pane .header-panel .label {
-    -fx-text-fill: -texto;
+    -fx-text-fill: -acento;
     -fx-font-weight: bold;
 }
 
